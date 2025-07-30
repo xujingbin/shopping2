@@ -1,0 +1,91 @@
+{
+  "name": "bestdeal",
+  "version": "1.0.0",
+  "description": "BestDeal - 最佳交易购物对比应用",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "build:android": "eas build --platform android",
+    "build:ios": "eas build --platform ios",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx --fix",
+    "type-check": "tsc --noEmit",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "clean": "expo r -c",
+    "prebuild": "expo prebuild",
+    "dev": "expo start --dev-client"
+  },
+  "dependencies": {
+    "expo": "~49.0.15",
+    "expo-status-bar": "~1.6.0",
+    "react": "18.2.0",
+    "react-native": "0.72.6",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/stack": "^6.3.20",
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "react-native-screens": "~3.22.0",
+    "react-native-safe-area-context": "4.6.3",
+    "expo-linear-gradient": "~12.3.0",
+    "expo-constants": "~14.4.2",
+    "expo-linking": "~5.0.2",
+    "expo-router": "^2.0.0",
+    "expo-splash-screen": "~0.20.5",
+    "expo-font": "~11.4.0",
+    "expo-image": "~1.3.4",
+    "axios": "^1.6.0",
+    "zustand": "^4.4.6",
+    "react-native-reanimated": "~3.3.0",
+    "react-native-gesture-handler": "~2.12.0",
+    "react-native-vector-icons": "^10.0.2",
+    "@expo/vector-icons": "^13.0.0",
+    "react-native-paper": "^5.11.4"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.14",
+    "@types/react-native": "~0.72.2",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "eslint": "^8.50.0",
+    "eslint-config-expo": "^7.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-native": "^4.1.0",
+    "prettier": "^3.0.3",
+    "typescript": "^5.1.3",
+    "jest": "^29.2.1",
+    "jest-expo": "~49.0.0",
+    "@testing-library/react-native": "^11.5.4",
+    "@testing-library/jest-native": "^5.4.3",
+    "react-test-renderer": "18.2.0"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "shopping",
+    "price-comparison",
+    "android",
+    "typescript"
+  ],
+  "author": "BestDeal Team",
+  "license": "MIT",
+  "private": true,
+  "jest": {
+    "preset": "jest-expo",
+    "transformIgnorePatterns": [
+      "node_modules/(?!((jest-)?react-native|@react-native(-community)?)|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@unimodules/.*|unimodules|sentry-expo|native-base|react-native-svg)"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.{ts,tsx}",
+      "!src/**/*.d.ts",
+      "!src/**/*.stories.{ts,tsx}"
+    ]
+  }
+} 
